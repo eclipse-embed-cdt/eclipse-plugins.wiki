@@ -1,8 +1,10 @@
 # Welcome to the GNU ARM Eclipse Plug-ins wiki!
 
 ## How to use
+TBD
 
 ## How it works
+TBD
 
 ## Releases
 
@@ -11,7 +13,6 @@
 * [GNU ARM Eclipse Plug-ins v2.9.1-201508011813](Release-v2.9.1-201508011813) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.1.201508011813)
 * [GNU ARM Eclipse Plug-ins v2.8.1-201504061754](Release-v2.8.1-201504061754) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.8.1-201504061754)
 * [GNU ARM Eclipse Plug-ins v2.7.1-201503211846](Release-v2.7.1-201503211846) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.7.1-201503211846)
-
 * [GNU ARM Eclipse Plug-ins v2.6.1-201502281154](Release-v2.6.1-201502281154) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.6.1-201502281154)
 * [GNU ARM Eclipse Plug-ins v2.5.1-201412191510](Release-v2.5.1-201412191510) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.5.1-201412191510)
 * [GNU ARM Eclipse Plug-ins v2.4.2-201411261616](Release-v2.4.2-201411261616) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.4.2-201411261616)
