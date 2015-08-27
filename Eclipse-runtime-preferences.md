@@ -1,5 +1,26 @@
 # How Eclipse runtime preferences and defaults work
 
+## Contents
+1. [Overview](#overview)
+1. [Multiple APIs](#multiple-apis)
+1. [Scopes](#scopes)
+1. [Eclipse preferences](#eclipse-preferences)
+  1. [Generic access](#generic-access)
+  1. [Direct access](#direct-access)
+1. [JFace preferences](#jface-preferences)
+1. [Persistent stores](#persistent-stores)
+  1. [Project store](#project store)
+  1. [Instance (workspace) store](#instance-workspace-store)
+  1. [Configuration (Eclipse) store](#configuration-eclipse-store)
+1. [Defaults]()
+  1. [In Eclipse startup options]()
+  1. [As product defaults]()
+  1. [As plug-in defaults]()
+  1. [In code]()
+  1. [Access to defaults]()
+1. [Windows path syntax]()
+1. [References]()
+
 Overview
 --------
 
