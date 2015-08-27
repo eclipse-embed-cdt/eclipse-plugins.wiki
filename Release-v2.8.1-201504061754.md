@@ -2,6 +2,8 @@
 
 Version 2.8.1-201504061754 is a new release; the main improvement is the addition of an experimental QEMU Debugging plug-in, using the [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki) emulator.  
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.8.1-201504061754)
+
 New features:
 
 * [GNU ARM Eclipse QEMU 2.2.92-20150404*-dev released](https://github.com/gnuarmeclipse/qemu/wiki/Release-v2.2.92-20150404)
