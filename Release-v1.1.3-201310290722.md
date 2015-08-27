@@ -2,6 +2,8 @@
 
 The main change is **the addition of the STM32F1x template**, that generates a fully configurable running sample, based on the original standard peripheral library (`STM32F10x_StdPeriph_Lib_V3.5.0`) from the stsw-stm32054.zip archive.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v1.1.3-201310290722)
+
 Other changes since the previous version:
 
 * Sourcery build tools for windows had wrong names; renamed to **cs-make**, **cs-rm**
