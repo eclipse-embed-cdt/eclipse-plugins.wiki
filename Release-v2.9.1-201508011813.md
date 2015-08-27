@@ -1,4 +1,7 @@
 # Version 2.9.1.201508011813 released
+
+_Aug 1, 2015_
+
 Version 2.9.1.201508011813 is a new release; the main improvement is the new version of the [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki) emulator (including a graphical LED emulator), paired with a new version of the QEMU Debugging plug-in; also embedded applications can now be executed in Run mode, not only in Debug mode.
 
 [Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.1.201508011813)
