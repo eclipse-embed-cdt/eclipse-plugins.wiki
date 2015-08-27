@@ -3,9 +3,9 @@ Version 2.9.1.201508011813 is a new release; the main improvement is the new ve
 
 New features:
 
-* [GNU ARM Eclipse QEMU 2.2.92-20150404*-dev released][2]; 
+* [GNU ARM Eclipse QEMU 2.2.92-20150404*-dev released](https://github.com/gnuarmeclipse/qemu/wiki/Release-v2.2.92-20150404); 
   ![The STM32F4-Discovery 4 LEDs.](images/stm32f4-discovery-leds.png)
-* [GNU ARM Eclipse Build Tools 2.6-20150715* released](??); 
+* [GNU ARM Eclipse Build Tools 2.6-20150715* released](https://github.com/gnuarmeclipse/windows-build-tools/wiki/Release-v2.6-20150715); 
 * a new version of the **QEMU Debugging plug-in** was added; the board and device definitions are copied from the project CMSIS configuration, if available; 
   ![The QEMU Debugger tab.](images/qemu-tab-debugger.png)
 * [feature-requests:#104] all debug launch configurations can also be started in **Run mode**; the difference is that breakpoint support is disabled, so execution will proceed without halting in breakpoints; 
@@ -17,7 +17,7 @@ New features:
   ![The simplified settings for makefile projects.](images/properties-c-settings-make.png)
 * [support-requests:#155] the STM32F4 template was updated to use **HAL v1.6**;
 * the **STM32F446xx** was added to the STM32F4 template;
-* the QEMU build script was updated to use Docker; the build procedure was extended to download most of the required libraries and build them from sources.</ul> 
+* the QEMU build script was updated to use Docker; the build procedure was extended to download most of the required libraries and build them from sources.
                     
 The following bugs were addressed:                    
 
@@ -34,7 +34,4 @@ Known problems:
                     
 * none so far
                     
-Note: for QEMU problems, please see the <a href="/blog/2015/08/02/gnu-arm-eclipse-qemu-2-3-50-20150801-dev-released/" target="_blank">separate post</a>.
-
- [1]: /blog/qemu/ "The GNU ARM Eclipse QEMU"
- [2]: /blog/2015/08/02/gnu-arm-eclipse-qemu-2-3-50-20150801-dev-released/ "GNU ARM Eclipse QEMU 2.3.50-20150801*-dev released"
+Note: for QEMU problems, please see the [separate post](https://github.com/gnuarmeclipse/qemu/wiki/Release-v2.2.92-20150404).
