@@ -4,6 +4,8 @@ Version 2.4.1 is a major release. The main additions, which extend the **CMSIS P
 
 The addition of the peripherals registers views is the first step to improve the debugging capabilities of GNU ARM Eclipse plug-ins with complex features, available usually in commercial suites.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.4.1-201410142110)
+
 ## New features
 
 * a new **Devices** tab was added to the **C/C++ Build** → **Settings** page, to associate a device, and possibly a board, to the project build configuration. The CMSIS Packs installed packages serve as the only source for devices and boards definitions, so it is necessary to first install the desired packages for this tab to be populated;
@@ -28,4 +30,3 @@ The addition of the peripherals registers views is the first step to improve the
 * the update site was not automatically added to the Eclipse update sites; fixed (the URL was added in a p2.inf file);
 * custom markers were added to the Problems view for Packs related events;
 * the packs and debug plug-ins were split into multiple plug-ins, and extension points were added to reduce dependencies; and make the plug-ins work, even with reduced functionality, without the packs plug-in.
-
