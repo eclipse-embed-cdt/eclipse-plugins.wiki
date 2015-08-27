@@ -12,7 +12,7 @@ New features:
   ![Accessing QEMU Run configurations.](images/2015/menu-run-qemu.png)
 * [feature-requests:#95] support for new ARM architectures (**arm7ve**, **armv8-a+crc**) and CPUs (**cortex-a12**, **cortex-m0.small-multiply**, **cortex-m0plus.small-multiply**, **cortex-m1.small-multiply**) was added; to match the capabilities of GCC 4.9;
 * support for **editing the toolchain path** for any supported toolchain was added; previously only the default toolchain path was editable; 
-  ![Global toolchain path editor.](images/2015/preferences-global-tools-paths-2.png)
+  ![Global toolchain path editor.](images/2015/preferences-c-build-global-tools-paths.png)
 * support for **configuring the toolchain for non-managed projects** was added; previously the indexer for non-managed projects could not be configured to match the actual build configuration;
   ![The simplified settings for makefile projects.](images/2015/properties-c-settings-make.png)
 * [support-requests:#155] the STM32F4 template was updated to use **HAL v1.6**;
