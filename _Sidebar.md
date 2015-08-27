@@ -7,4 +7,4 @@
 * [[How to build]]
 * [[Change log]]
 
-**[Releases]()**
+**[Releases](Releases)**
