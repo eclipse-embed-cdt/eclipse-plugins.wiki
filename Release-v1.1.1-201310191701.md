@@ -6,6 +6,8 @@ Changes since the previous version:
 * a new toolchain, named _Custom_ was added, to be used for testing custom template configurations
 * a new C template was added to generate functional Cortex-M3 semi-hosting projects
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v1.1.1-201310191701)
+
 Please note that although the linker script update maintains compatibility with previous version, and old projects still work, it is recommended to update them to the new format. For this, close the Eclipse and manually edit the .cproject file to remove lines containing
 
 ```
