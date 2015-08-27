@@ -4,7 +4,7 @@
 * [Support]()
 
 **[How it works]()**
-TBD
+* TBD
 
 **[How to build]()**
 * [[How to build]]
@@ -12,4 +12,4 @@ TBD
 
 **[Releases](Releases)**
 
-**[[About]]
+**[[About]]**
