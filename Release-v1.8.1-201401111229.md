@@ -2,6 +2,8 @@
 
 The main changes are **the addition of the STM32F0x templates**, the possibility to use the plug-in even for **non-managed (Makefile) projects**, and the possibility to use **the internal builder** (except for generating the listing file).
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v1.8.1-201401111229)
+
 New features:
 
 * [feature-request:#23] the **STM32F0x** template was added.
