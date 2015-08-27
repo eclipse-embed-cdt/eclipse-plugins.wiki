@@ -2,6 +2,8 @@
 
 Version 2.5.1-201412191510 is a new release; the main improvements include a **more reliable J-Link GDB server startup** code and an **improved Peripherals** view, also handling **enumerated fields**.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.5.1-201412191510)
+
 New features:
 
 * the code used to start the **J-Link GDB server** was rewritten for a more reliable error processing; for the best user experience, some changes were also required in the SEGGER software, currently available only in beta (V4.95e); with this new version, the **Other options** required to start the GDB server are `-singlerun -strict -timeout 0`;
