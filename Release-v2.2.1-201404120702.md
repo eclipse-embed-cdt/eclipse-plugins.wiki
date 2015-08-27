@@ -2,6 +2,8 @@
 
 Version 2.2.1 is a major release. The main changes are: **the complete overhaul of the template plug-ins**, the addition of a **generic Cortex-M template**, the addition of the **STM32F2xx** template and a better integration of the Freescale PEx template with the Processor Expert 10.4 version.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.2.1-201404120702)
+
 New features:
 
 * the generic Cortex-M template was added, to provide a starting point for projects using processors not yet fully supported
@@ -75,4 +77,3 @@ Other changes:
 * [feature-requests:#40] on Cortex-M3/M4 the trace semihosting output code can check if not running under debugger and skip the semihosting call, so it is possible to execute the applications built for Debug without the debugger connected (unfortunately for Cortex-M0/M0+ the debug registers are not available to the application, so this test cannot be done)
 * for all STM32 templates, the USE_FULL_ASSERT was added to debug configurations, and assert_param() is functional
 * J-Link & OpenOCD: most fields in the interface are now persistent, serving as defaults when creating new debug configurations.
-
