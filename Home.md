@@ -9,40 +9,35 @@ TBD
 
 ## How it works
 ### Runtime preferences
-* How Eclipse runtime preferences work
-* ilg.gnuarmeclipse.managedbuild.cross defaults
-* ilg.gnuarmeclipse.managedbuild.cross persistent values & toolchain ids
-* ilg.gnuarmeclipse.debug.gdbjtag.jlink defaults
-* ilg.gnuarmeclipse.debug.gdbjtag.jlink persistent values (workspace)
-* ilg.gnuarmeclipse.debug.gdbjtag.openocd defaults
-* ilg.gnuarmeclipse.debug.gdbjtag.openocd persistent values (workspace)
-* ilg.gnuarmeclipse.debug.gdbjtag.qemu defaults
-* ilg.gnuarmeclipse.debug.gdbjtag.qemu persistent values (workspace)
+* [How Eclipse runtime preferences work](Eclipse-runtime-preferences)
+* [ilg.gnuarmeclipse.managedbuild.cross](Preferences-ilg.gnuarmeclipse.managedbuild.cross) persistent values & toolchain ids
+* [ilg.gnuarmeclipse.debug.gdbjtag.jlink](Preferences-ilg.gnuarmeclipse.debug.gdbjtag.jlink) persistent values (workspace)
+* [ilg.gnuarmeclipse.debug.gdbjtag.openocd](Preferences-ilg.gnuarmeclipse.debug.gdbjtag.openocd) persistent values (workspace)
+* [ilg.gnuarmeclipse.debug.gdbjtag.qemu](Preferences-ilg.gnuarmeclipse.debug.gdbjtag.qemu) persistent values (workspace)
 
 ### Debugging options
-* How Eclipse debugging options work
-* Platform tracing facility
+* [How Eclipse debugging options work](Eclipse-debugging-options)
+* [Platform tracing facility](https://wiki.eclipse.org/FAQ_How_do_I_use_the_platform_debug_tracing_facility)
 
 ### GNU ARM Eclipse extension points
 The GNU ARM Eclipse plug-ins define several custom extension points, to facilitate the integration with third-party plug-ins.
-* ilg.gnuarmeclipse.debug.core.cprojectExtra (C Project Extra Data Manager)
-* ilg.gnuarmeclipse.debug.core.svdPath (SVD Path Manager)
+* [ilg.gnuarmeclipse.debug.core.cprojectExtra](Extension-ilg.gnuarmeclipse.debug.core.cprojectExtra) (C Project Extra Data Manager)
+* [ilg.gnuarmeclipse.debug.core.svdPath](Extension-ilg.gnuarmeclipse.debug.core.svdPath) (SVD Path Manager)
 
 ## Miscellaneous
-* Eclipse Development Tips & Tricks
+* [Eclipse Development Tips & Tricks](Eclipse-tips-tricks)
 * PAD file
-* About
-* Change log
 
-## Hot to build
+## How to build
 How to build the plug-ins from sources and publish them.
-* Prerequisites
-* How to build
-* How to publish
-* Development environment
+* [Prerequisites](Build-prerequisites)
+* [How to build](Build-procedure)
+* [How to publish](Publish-procedure)
+* [Development environment](Development-environment)
+* [[Change log]]
 
 ## Hardware
-* J-Link and STM32 boards (how to build a cable to connect the J-Link to STM32 DISCOVERY and NUCLEO boards)
+* [J-Link and STM32 boards](J-Link-STM32-boards) (how to build a cable to connect the J-Link to STM32 DISCOVERY and NUCLEO boards)
 
 ## References
 
@@ -71,3 +66,8 @@ How to build the plug-ins from sources and publish them.
 ## Releases
 * [latest release](Release-v2.9.3-201508190739) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.3-201508190739)
 * [older releases](Releases)
+
+## About
+* About the project
+* About this site
+* About the authors
