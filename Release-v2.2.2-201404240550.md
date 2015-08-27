@@ -5,6 +5,8 @@ This is a maintenance release, issued to correct the following bugs:
 * [bugs:#104]: Allocate console for OpenOCD kept grey on Windows; due to a bug in the Windows build of OpenOCD, the executable cannot run without a console, so on Windows it is not possible to  disable the OpenOCD console window;
 * [bugs:#105]: GNU Linker Error Parser added to C/C++ link tools; the linker error parser was missing from the linker tools, so linker errors were not recognised as errors and no links to the project files were possible; fixed.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.2.2-201404240550)
+
 In addition, the following changes were applied to the development environment:
 
 * in preparation for Eclipse 4.4 Luna, the JDK was switched to version 7
