@@ -2,6 +2,8 @@
 
 Version 2.4.2-201411261616 is a maintenance release; the main improvements include support for **Peripherals** view in the **OpenOCD** debug plug-in and the **newlib-nano** explicit configuration options.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.4.2-201411261616)
+
 New features:
 
 * [feature-requests:#73] the **Peripherals** view is now visible in **OpenOCD** too
