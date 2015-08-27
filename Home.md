@@ -9,7 +9,7 @@ TBD
 
 ## How it works
 ### Runtime preferences
-* [How Eclipse runtime preferences work](Eclipse-runtime-preferences)
+* [How Eclipse runtime preferences and defaults work](Eclipse-runtime-preferences)
 * [ilg.gnuarmeclipse.managedbuild.cross](Preferences-ilg.gnuarmeclipse.managedbuild.cross) persistent values & toolchain ids
 * [ilg.gnuarmeclipse.debug.gdbjtag.jlink](Preferences-ilg.gnuarmeclipse.debug.gdbjtag.jlink) persistent values (workspace)
 * [ilg.gnuarmeclipse.debug.gdbjtag.openocd](Preferences-ilg.gnuarmeclipse.debug.gdbjtag.openocd) persistent values (workspace)
