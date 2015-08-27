@@ -1,1 +1,1 @@
-[[Home]] | [How to use](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-to-use) | [How it works](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-it-works) | [Releases](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki/Releases) | Copyright © 2015 Liviu Ionescu
+[[Home]] | [How to use](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-to-use) | [How it works](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-it-works) | [Releases](Releases) | Copyright © 2015 Liviu Ionescu
