@@ -1,5 +1,7 @@
 # Version 2.9.2-201508071246 released
 
+_Aug 7, 2015_
+
 Version 2.9.2-201508071246 is a maintenance release; the main improvements include support for multi-LED boards in the STM32F4 C++ template and more elaborate PLL settings in the STM32F4 templates.
 
 [Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.2-201508071246)
