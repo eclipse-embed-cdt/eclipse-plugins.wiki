@@ -2,6 +2,8 @@
 
 The main change is **the addition of the STM32F3x template**, that generates a fully configurable running sample, based on the original standard peripheral libraries (`STM32F30x_DSP_StdPeriph_Lib_V1.0.0` from the stsw-stm32108.zip archive and `STM32F37x_DSP_StdPeriph_Lib_V1.0.0` from stsw-stm32115.zip).
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v1.1.5-201311101919)
+
 Bugs fixed:
 
 * [bugs:#62] the (*.bss.*) was missing in linker scripts; added
