@@ -1,5 +1,7 @@
 # Version 2.5.1-201412191510 released
 
+_Dec 19, 2015_
+
 Version 2.5.1-201412191510 is a new release; the main improvements include a **more reliable J-Link GDB server startup** code and an **improved Peripherals** view, also handling **enumerated fields**.
 
 [Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.5.1-201412191510)
