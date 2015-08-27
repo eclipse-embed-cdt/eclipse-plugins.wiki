@@ -2,6 +2,8 @@
 
 Version 2.9.2-201508071246 is a maintenance release; the main improvements include support for multi-LED boards in the STM32F4 C++ template and more elaborate PLL settings in the STM32F4 templates.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.2-201508071246)
+
 New features:
 
   * the STM32F4 template was extended to generate projects that can blink **multiple LEDs**, with special focus on the **STM32F4-Discovery** board, which features 4 user LEDs; this project is now the default test project, and can be easily **tested on QEMU** which fully support this board.
