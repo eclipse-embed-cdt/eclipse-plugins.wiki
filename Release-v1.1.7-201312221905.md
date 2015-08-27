@@ -2,6 +2,8 @@
 
 The main change is **the addition of the J-Link debugging plug-in**, that supports the SEGGER J-Link JTAG/SWD probe, including extra features, like transparent integration of the GDB server, integration of the Serial Wire Viewer (SWV) window as a standard Eclipse console, a functional restart button, and [more](http://gnuarmeclipse.livius.net/blog/jlink-debugging/).
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v1.1.7-201312221905)
+
 New features:
 
 * [feature-request:#23] the _**echo**_ command was added to the Cross Build Tools archive to prevent the _missing command_ error that affected the Windows versions of the plug-in when new projects were created
