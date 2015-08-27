@@ -6,7 +6,7 @@ New features:
 
 * [GNU ARM Eclipse QEMU 2.2.92-20150404*-dev released](https://github.com/gnuarmeclipse/qemu/wiki/Release-v2.2.92-20150404)
 * the QEMU Debugging plug-in was added 
-  ![The QEMU Debugging plug-in.](images/2015/qemu-tab-debugger-intro.png)
+  ![The QEMU Debugging plug-in.](images/2015/launch-qemu-debugger-intro.png)
 
 The following bugs were addressed:
     
