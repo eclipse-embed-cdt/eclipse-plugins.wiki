@@ -2,6 +2,7 @@
 
 Version 2.3.1 is a major release. The main addition is an experimental version of the [CMSIS Pack](http://www.keil.com/pack/doc/cmsis/Pack/html/index.html) Installer. The information in these packages will later be used to automatically generate the **linker scripts**, to view **processor registers** during debug sessions and finally to provide the required building blocks for **elaborate templates**.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.3.1-201407120554)
 
 New features
 
