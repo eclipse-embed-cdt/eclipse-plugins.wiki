@@ -1,5 +1,7 @@
 # Version 2.7.1-201503211846 released
 
+_Mar 21, 2015_
+
 Version 2.7.1-201503211846 is a new release; the main improvements include: a new set of preferences pages to configure the debug tools paths (J-Link, OpenOCD); as a homage to the team who created the former CodeRed suite, a new debug perspective named **CodeRed** was added, intended to be compatible with the CodeRed Develop perspective.
 
 [Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.7.1-201503211846)
