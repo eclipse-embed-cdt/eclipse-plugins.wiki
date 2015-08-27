@@ -2,6 +2,8 @@
 
 The main changes are the improvements done in the templates code.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v1.1.6-201311220955)
+
 New features:
 
 * separate template configurations for standalone, retargetting or semihosting
@@ -23,4 +25,3 @@ Other changes:
 * when using startup files, the DEBUG version of ResetHandler is no longer naked, to allow breakpoints
 * since the `__register_exitproc()` provided by newlib seems buggy, add an empty `__register_exitproc()` in startup_cm.c to avoid startup crash when using startup files
 * the error processing in `_write_trace_semihosting_stdout()` is more elaborate.
-
