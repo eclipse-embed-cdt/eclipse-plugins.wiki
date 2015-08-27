@@ -4,7 +4,7 @@ Version 2.9.1.201508011813 is a new release; the main improvement is the new ve
 New features:
 
 * [GNU ARM Eclipse QEMU 2.2.92-20150404*-dev released](https://github.com/gnuarmeclipse/qemu/wiki/Release-v2.2.92-20150404); 
-  ![The STM32F4-Discovery 4 LEDs.](images/2015/stm32f4-discovery-leds.png)
+  ![The STM32F4-Discovery 4 LEDs.](images/2015/board-stm32f4-discovery-leds.png)
 * [GNU ARM Eclipse Build Tools 2.6-20150715* released](https://github.com/gnuarmeclipse/windows-build-tools/wiki/Release-v2.6-20150715); 
 * a new version of the **QEMU Debugging plug-in** was added; the board and device definitions are copied from the project CMSIS configuration, if available; 
   ![The QEMU Debugger tab.](images/2015/launch-qemu-debugger.png)
