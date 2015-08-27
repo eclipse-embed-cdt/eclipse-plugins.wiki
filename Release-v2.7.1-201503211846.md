@@ -17,9 +17,9 @@ New features:
   ![Supported Toolchains.](images/2015/properties-c-setting-toolchains-names.png)
 * [feature-requests:#59] to help others integrate the GNU ARM Eclipse plug-ins in their Eclipse suites, default values can now be used to configure most of the tools processing and debugger GUI elements;
 * [bugs:#141] the J-Link specific **Connect to running target** was re-enabled, since recent SEGGER releases fixed the initial bugs and this very powerful debug feature is now fully functional; 
-  ![Connect to running target.](images/2015/jlink-debugger-running.png)
+  ![Connect to running target.](images/2015/launch-jlink-debugger-running.png)
 * for Windows users, a new command line option (**-nogui**) was added when starting the J-Link GDB Server, to prevent displaying the annoying GUI windows on top of Eclipse windows; 
-  ![The -nogui option.](images/2015/jlink-debugger-nogui.png)
+  ![The -nogui option.](images/2015/launch-jlink-debugger-nogui.png)
 
 The following bugs were addressed:
                         
