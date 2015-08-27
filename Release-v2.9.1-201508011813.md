@@ -7,7 +7,7 @@ New features:
   ![The STM32F4-Discovery 4 LEDs.](images/2015/stm32f4-discovery-leds.png)
 * [GNU ARM Eclipse Build Tools 2.6-20150715* released](https://github.com/gnuarmeclipse/windows-build-tools/wiki/Release-v2.6-20150715); 
 * a new version of the **QEMU Debugging plug-in** was added; the board and device definitions are copied from the project CMSIS configuration, if available; 
-  ![The QEMU Debugger tab.](images/2015/qemu-tab-debugger.png)
+  ![The QEMU Debugger tab.](images/2015/launch-qemu-debugger.png)
 * [feature-requests:#104] all debug launch configurations can also be started in **Run mode**; the difference is that breakpoint support is disabled, so execution will proceed without halting in breakpoints; 
   ![Accessing QEMU Run configurations.](images/2015/qemu-menu-run.png)
 * [feature-requests:#95] support for new ARM architectures (**arm7ve**, **armv8-a+crc**) and CPUs (**cortex-a12**, **cortex-m0.small-multiply**, **cortex-m0plus.small-multiply**, **cortex-m1.small-multiply**) was added; to match the capabilities of GCC 4.9;
