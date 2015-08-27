@@ -1,6 +1,6 @@
 # Version 1.1.3-201310290722 released
 
-The main change is **the addition of the STM32F1x template**, that generates a fully configurable running sample, based on the original standard peripheral library (STM32F10x_StdPeriph_Lib_V3.5.0) from the stsw-stm32054.zip archive.
+The main change is **the addition of the STM32F1x template**, that generates a fully configurable running sample, based on the original standard peripheral library (`STM32F10x_StdPeriph_Lib_V3.5.0`) from the stsw-stm32054.zip archive.
 
 Other changes since the previous version:
 
