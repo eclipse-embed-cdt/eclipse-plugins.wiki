@@ -8,9 +8,66 @@ In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in gene
 TBD
 
 ## How it works
-TBD
+### Runtime preferences
+* How Eclipse runtime preferences work
+* ilg.gnuarmeclipse.managedbuild.cross defaults
+* ilg.gnuarmeclipse.managedbuild.cross persistent values & toolchain ids
+* ilg.gnuarmeclipse.debug.gdbjtag.jlink defaults
+* ilg.gnuarmeclipse.debug.gdbjtag.jlink persistent values (workspace)
+* ilg.gnuarmeclipse.debug.gdbjtag.openocd defaults
+* ilg.gnuarmeclipse.debug.gdbjtag.openocd persistent values (workspace)
+* ilg.gnuarmeclipse.debug.gdbjtag.qemu defaults
+* ilg.gnuarmeclipse.debug.gdbjtag.qemu persistent values (workspace)
+
+### Debugging options
+* How Eclipse debugging options work
+* Platform tracing facility
+
+### GNU ARM Eclipse extension points
+The GNU ARM Eclipse plug-ins define several custom extension points, to facilitate the integration with third-party plug-ins.
+* ilg.gnuarmeclipse.debug.core.cprojectExtra (C Project Extra Data Manager)
+* ilg.gnuarmeclipse.debug.core.svdPath (SVD Path Manager)
+
+## Miscellaneous
+* Eclipse Development Tips & Tricks
+* PAD file
+* About
+* Change log
+
+## Hot to build
+How to build the plug-ins from sources and publish them.
+* Prerequisites
+* How to build
+* How to publish
+* Development environment
+
+## Hardware
+* J-Link and STM32 boards (how to build a cable to connect the J-Link to STM32 DISCOVERY and NUCLEO boards)
+
+## References
+
+### Eclipse
+*   [Eclipse.org Wiki](http://wiki.eclipse.org/Main_Page)
+*   [Eclipse User Interface Guidelines](http://wiki.eclipse.org/User_Interface_Guidelines)
+*   [SWT Widgets](http://www.eclipse.org/swt/widgets/)
+*   [Eclipse Luna documentation](http://help.eclipse.org/luna/index.jsp)
+*   [Introduction to Programming with DSF](http://help.eclipse.org/luna/topic/org.eclipse.cdt.doc.isv/guide/dsf/intro/dsf_programming_intro.html)
+*   [CDT DSF debug](http://wiki.eclipse.org/CDT/cdt-debug-dsf-gdb-extensibility)
+
+### Other
+*   [ARM CMSIS](http://www.keil.com/pack/doc/cmsis/General/html/index.html)
+*   [ARM Connected Community: ARM & Keil Tools](http://community.arm.com/groups/tools/blog)
+*   [Google Groups: CMSIS](https://groups.google.com/forum/#!forum/cmsis)
+*   [Forge site support \#6343 Project description not propagated to all tools](https://sourceforge.net/p/forge/site-support/6343/)
+
+### Installers
+*   [NSIS](http://nsis.sourceforge.net/Main_Page)
+*   [Single Package](http://blogs.msdn.com/b/windows_installer_team/archive/2009/09/02/authoring-a-single-package-for-per-user-or-per-machine-installation-context-in-windows-7.aspx)
+
+### Articles
+
+-   [GNU ARM Eclipse: open source tools with (experimental) CMSIS Pack support](http://community.arm.com/groups/tools/blog/2014/07/17/gnu-arm-eclipse-open-source-tools-with-experimental-cmsis-pack-support)
 
 ## Releases
-
 * [latest release](Release-v2.9.3-201508190739) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.3-201508190739)
 * [older releases](Releases)
