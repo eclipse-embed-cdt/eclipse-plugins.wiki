@@ -1,5 +1,7 @@
 # Version 2.6.1-201502281154 released
 
+_Feb 28, 2015_
+
 Version 2.6.1-201502281154 is a new release; the main improvements include: significant **stability and reliability** changes to the **Peripheral view**, making it production ready; a new **mechanism to manage the toolchain path and build tools path**; for a better integration with the debug plug-ins, a new distribution of OpenOCD was added as a subproject named **GNU ARM Eclipse OpenOCD**.
 
 [Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.6.1-201502281154)
