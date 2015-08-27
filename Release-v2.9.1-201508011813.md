@@ -9,7 +9,7 @@ New features:
 * a new version of the **QEMU Debugging plug-in** was added; the board and device definitions are copied from the project CMSIS configuration, if available; 
   ![The QEMU Debugger tab.](images/2015/launch-qemu-debugger.png)
 * [feature-requests:#104] all debug launch configurations can also be started in **Run mode**; the difference is that breakpoint support is disabled, so execution will proceed without halting in breakpoints; 
-  ![Accessing QEMU Run configurations.](images/2015/qemu-menu-run.png)
+  ![Accessing QEMU Run configurations.](images/2015/menu-run-qemu.png)
 * [feature-requests:#95] support for new ARM architectures (**arm7ve**, **armv8-a+crc**) and CPUs (**cortex-a12**, **cortex-m0.small-multiply**, **cortex-m0plus.small-multiply**, **cortex-m1.small-multiply**) was added; to match the capabilities of GCC 4.9;
 * support for **editing the toolchain path** for any supported toolchain was added; previously only the default toolchain path was editable; 
   ![Global toolchain path editor.](images/2015/preferences-global-tools-paths-2.png)
