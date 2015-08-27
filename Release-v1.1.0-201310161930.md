@@ -4,6 +4,8 @@
 
 The first version of the GNU ARM Eclipse Plug-in SE (second edition) is publicly available, after about two weeks of development and tests.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v1.1.0-201310161930)
+
 It includes support for the same toolchains as the last 0.5.x version, but the implementation is completely new.
 
 ## Changes and other goodies
@@ -19,4 +21,3 @@ Other changes include a better option management, with most options being define
 Indexer support is also improved, by passing all relevant options to the discovery process; for users this means a **lower risk out-of-sync index** (the mysterious situation when the build passes successfully, but the editor still reports various strange errors).
 
 This first version is marked as ‘Experimental’, which means it must be treated with caution for production environments. Depending on the bug reports received during the next period, this status will probably be lifted with the next version.
-
