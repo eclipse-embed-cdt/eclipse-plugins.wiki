@@ -4,17 +4,17 @@ Version 2.9.1.201508011813 is a new release; the main improvement is the new ve
 New features:
 
 * [GNU ARM Eclipse QEMU 2.2.92-20150404*-dev released](https://github.com/gnuarmeclipse/qemu/wiki/Release-v2.2.92-20150404); 
-  ![The STM32F4-Discovery 4 LEDs.](images/stm32f4-discovery-leds.png)
+  ![The STM32F4-Discovery 4 LEDs.](images/2015/stm32f4-discovery-leds.png)
 * [GNU ARM Eclipse Build Tools 2.6-20150715* released](https://github.com/gnuarmeclipse/windows-build-tools/wiki/Release-v2.6-20150715); 
 * a new version of the **QEMU Debugging plug-in** was added; the board and device definitions are copied from the project CMSIS configuration, if available; 
-  ![The QEMU Debugger tab.](images/qemu-tab-debugger.png)
+  ![The QEMU Debugger tab.](images/2015/qemu-tab-debugger.png)
 * [feature-requests:#104] all debug launch configurations can also be started in **Run mode**; the difference is that breakpoint support is disabled, so execution will proceed without halting in breakpoints; 
-  ![Accessing QEMU Run configurations.](images/qemu-menu-run.png)
+  ![Accessing QEMU Run configurations.](images/2015/qemu-menu-run.png)
 * [feature-requests:#95] support for new ARM architectures (**arm7ve**, **armv8-a+crc**) and CPUs (**cortex-a12**, **cortex-m0.small-multiply**, **cortex-m0plus.small-multiply**, **cortex-m1.small-multiply**) was added; to match the capabilities of GCC 4.9;
 * support for **editing the toolchain path** for any supported toolchain was added; previously only the default toolchain path was editable; 
-  ![Global toolchain path editor.](images/preferences-global-tools-paths-2.png)
+  ![Global toolchain path editor.](images/2015/preferences-global-tools-paths-2.png)
 * support for **configuring the toolchain for non-managed projects** was added; previously the indexer for non-managed projects could not be configured to match the actual build configuration;
-  ![The simplified settings for makefile projects.](images/properties-c-settings-make.png)
+  ![The simplified settings for makefile projects.](images/2015/properties-c-settings-make.png)
 * [support-requests:#155] the STM32F4 template was updated to use **HAL v1.6**;
 * the **STM32F446xx** was added to the STM32F4 template;
 * the QEMU build script was updated to use Docker; the build procedure was extended to download most of the required libraries and build them from sources.
