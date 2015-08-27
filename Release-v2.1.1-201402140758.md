@@ -2,6 +2,8 @@
 
 The main change (marked by the increase of the major number to 2.x) is that **debugging support** in GNU ARM Eclipse became **official** (the previous Experimental status was removed), with two variants, for a professional product (the **SEGGER J-Link**) and for the major open source solution (**OpenOCD**). Another important change was the addition of **Freescale templates**.
 
+[Binary files »](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.1.1-201402140758)
+
 New features:
 
 * the debug plug-in for **OpenOCD** was added
