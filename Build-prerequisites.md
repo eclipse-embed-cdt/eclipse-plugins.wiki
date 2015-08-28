@@ -87,12 +87,7 @@ This separate instance of Eclipse will be used to test the plug-in.
 On Unix systems, the recommended method is using a command line:
 
     $ cd .../GNU ARM Eclipse
-    $ git clone git://git.code.sf.net/p/gnuarmeclipse/se gnuarmeclipse-se.git
-
-or, for read/write access:
-
-    $ cd .../GNU ARM Eclipse
-    $ git clone ssh://ilg-ul@git.code.sf.net/p/gnuarmeclipse/se gnuarmeclipse-se.git
+    $ git clone https://github.com/gnuarmeclipse/gnuarmeclipse.git gnuarmeclipse.git
 
 On Windows, without a git command, you can use Eclipse to clone the Git repository
 
@@ -103,13 +98,13 @@ On Windows, without a git command, you can use Eclipse to clone the Git reposito
   * select **Clone URI**
   * click **Next**
 * Source Git Repository
-  * URI: <git://git.code.sf.net/p/gnuarmeclipse/se> (use **<ssh://ilg-ul@git.code.sf.net/p/gnuarmeclipse/se>** for RW access)
+  * URI: https://github.com/gnuarmeclipse/gnuarmeclipse.git
   * click **Next**
 * Branch Selection
   * select all branches
   * click **Next**
 * Local Destination
-  * Directory: .../GNU ARM Eclipse/gnuarmeclipse-se.git
+  * Directory: .../GNU ARM Eclipse/gnuarmeclipse.git
   * Initial branch: stable
   * click **Next**
 * Select a wizard to use for importing projects
@@ -124,7 +119,7 @@ Import projects using Maven
   * Maven → **Existing Maven Projects**
   * click **Next**
 * Maven Projects
-  * Root Directory: .../GNU ARM Eclipse/gnuarmeclipse-se.git
+  * Root Directory: .../GNU ARM Eclipse/gnuarmeclipse.git
   * Add project(s) to working set: GNU ARM Eclipse SE
   * click **Finish**
 If doing this on a fresh Eclipse, accept to install **Tycho Project Configurators**.
