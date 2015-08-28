@@ -34,7 +34,7 @@ How to build the plug-ins from sources and publish them.
 * [How to build](Build-procedure)
 * [How to publish](Publish-procedure)
 * [Development environment](Development-environment)
-* [[Change log]]
+* [[Change log]] ([2014](Change-log-2014)) ([2013](Change-log-2013)) ([v0.5.x](Change-log-v05x))
 
 ## Hardware
 * [J-Link and STM32 boards](J-Link-STM32-boards) (how to build a cable to connect the J-Link to STM32 DISCOVERY and NUCLEO boards)
