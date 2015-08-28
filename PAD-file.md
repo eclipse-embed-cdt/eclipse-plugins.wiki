@@ -6,6 +6,8 @@
 
 The GNU ARM Eclipse Plug-in PAD file is publically available in the [project web](http://gnuarmeclipse.sourceforge.net/padfiles/pad_file.xml).
 
+**TODO: update for the new PAD use and project structure!**
+
 # How to edit
 
 Use the online [PADBuilder.com](http://www.padbuilder.com/).
