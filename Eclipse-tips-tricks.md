@@ -1,16 +1,16 @@
 # Eclipse Development Tips & Tricks
 
 ## Contents 
-1. [Find project from configuration]()
-1. [Display a message box from a non-UI thread]()
-1. [Run code in UI thread]()
-1. [Generate an unpacked plug-in]()
-1. [Get the path of folder where Eclipse is installed]()
-1. [Get the path of a resource in another plug-in]()
-1. [Template shared defaults]()
-1. [Custom default files]()
-1. [Global markers]()
-1. [Configuration folders within PDE]()
+1. [Find project from configuration](#find-project-from-configuration)
+1. [Display a message box from a non-UI thread](#display-a-message-box-from-a-non-ui-thread)
+1. [Run code in UI thread](#run-code-in-ui-thread)
+1. [Generate an unpacked plug-in](#generate-an-unpacked-plug-in)
+1. [Get the path of folder where Eclipse is installed](#get-the-path-of-folder-where-eclipse-is-installed)
+1. [Get the path of a resource in another plug-in](#get-the-path-of-a-resource-in-another-plug-in)
+1. [Template shared defaults](#template-shared-defaults)
+1. [Custom default files](#custom-default-files)
+1. [Global markers](#global-markers)
+1. [Configuration folders within PDE](#configuration-folders-within-pde)
 
 ## Find project from configuration
 
