@@ -5,9 +5,56 @@ These plug-ins provide Eclipse CDT (C/C++ Development Tooling) extensions for **
 In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in general to **manage ARM and AArch64 projects** (executables and static/shared libraries, in both 32 and 64-bits versions) with the Eclipse framework (currently tested up to Eclipse 4.4 Luna). The plug-ins run on Windows, GNU/Linux and Mac OS X. For more details please visit the Features page.
 
 ## How to use
-TBD
+Features
 
-## How it works
+### Install
+  * Overview
+  * Eclipse plug-ins install
+  * Toolchain(s) install
+  * Windows build tools (make & rm) install
+  * Debugging
+    * Overview
+    * SEGGER J-Link install
+    * OpenOCD install
+    * QEMU install
+  * Downloads
+
+### Important
+  * Workspace preferences
+  * Toolchain path
+  * Project portability
+
+### Tutorials
+  * Create a Blinky ARM test project
+  * Create a Hello ARM test project
+
+### How to use
+  * The managed build plug-in
+  * The packs manager (CMSIS)
+  * Assign a device
+
+### Templates
+  * Overview
+  * Cortex-M template
+  * STM32Fxx templates
+  * Freescale KLxx templates
+
+### Debugging
+  * Overview
+  * The SEGGER J-Link plug-in
+  * The OpenOCD plug-in
+  * The QEMU plug-in
+  * The peripheral registers view (CMSIS)
+
+### Advanced
+* Headless builds
+
+### Support
+* Known issues
+* FAQ
+* SourceForge tickets
+
+## Under the hood
 ### Runtime preferences
 * [How Eclipse runtime preferences and defaults work](Eclipse-runtime-preferences)
 * [ilg.gnuarmeclipse.managedbuild.cross](Preferences-ilg.gnuarmeclipse.managedbuild.cross) persistent values & toolchain ids
