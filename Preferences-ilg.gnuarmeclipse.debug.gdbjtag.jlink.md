@@ -1,6 +1,12 @@
 # ilg.gnuarmeclipse.debug.gdbjtag.jlink - persistent values
 
-## The preferences values
+## The workspace storage
+
+The J-Link settings are persistent in the workspace scope, and the storage file is located at:
+
+    .../workspace/.metadata/.plugins/org.eclipse.core.runtime/.settings/ilg.gnuarmeclipse.debug.gdbjtag.jlink.prefs
+
+## The Properties
 
 The J-Link preferences define the device name and all other J-Link related setting from the plug-in settings page.
 
@@ -33,12 +39,6 @@ The J-Link preferences define the device name and all other J-Link related setti
     gdb.server.interface=swd
     gdb.server.other=-singlerun -strict -timeout 0
     gdb.server.speed=1000
-
-## The workspace storage
-
-The J-Link settings are persistent in the workspace scope, and the storage file is located at:
-
-    .../workspace/.metadata/.plugins/org.eclipse.core.runtime/.settings/ilg.gnuarmeclipse.debug.gdbjtag.jlink.prefs
 
 ## Launcher defaults
 
