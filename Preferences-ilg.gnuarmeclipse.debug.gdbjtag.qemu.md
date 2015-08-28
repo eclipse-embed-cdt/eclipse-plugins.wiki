@@ -1,4 +1,4 @@
-# Ilg.gnuarmeclipse.debug.gdbjtag.qemu persistent values
+# ilg.gnuarmeclipse.debug.gdbjtag.qemu - persistent values
 
 The workspace storage
 ---------------------
