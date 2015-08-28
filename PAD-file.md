@@ -10,19 +10,12 @@ The GNU ARM Eclipse Plug-in PAD file is publically available in the [project web
 
 # How to edit
 
-Use the online [PADBuilder.com](http://www.padbuilder.com/).
+Use the online [AppVisor](http://www.appvisor.com/)
 
--   Import from existing PAD using the project PAD (http://gnuarmeclipse.sourceforge.net/padfiles/pad_file.xml).
--   Update fields.
--   Generate PAD
--   Save as file
+Unfortunately it does not support long URLs and the GitHub Release URL cannot be entered. 
 
-A file called result.xml is created in the Downloads folder.
+The old solution was [PADBuilder.com](http://www.padbuilder.com/).
 
 # How to publish
 
-Go to the local repository folder, copy the new file here and commit:
-
-    cd /Users/ilg/My\ Files/MacBookPro\ Vault/Projects/SourceForge\ repos/gnuarmeclipse/padfiles
-    cp ~/Downloads/result.xml pad_file.xml
-    svn commit pad_file.xml
+**AppVisor** can directly publish the file, after validation.
