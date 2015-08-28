@@ -116,7 +116,7 @@ Name the post like: *Release v2.9.3 201508190739*, title: *Version 2.2.1-2014041
 
 The structure of the post should contain:
 
-* date, as _Aug 1, 2015_
+* date, as _Aug 1, 2015_ (italics)
 * one intro paragraph with the summary of the changes
 * a link to `[Binary files »]()`, currently empty, to be filled with the release URL
 * ## New features
