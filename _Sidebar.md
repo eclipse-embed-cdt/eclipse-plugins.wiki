@@ -1,9 +1,15 @@
 **[How to use](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-to-use)**
-* [[Overview]]
-* [[Install]]
-* [Support]()
+* [[Features]]
+* [Install](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#install)
+* [Important](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#important)
+* [Tutorials](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#tutorials)
+* [How to use](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-to-use-1)
+* [Templates](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#templates)
+* [Debugging](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#debugging)
+* [Advanced](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#advanced)
+* [Support](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#support)
 
-**[How it works](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-it-works)**
+**[Under the hood](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#under-the-hood)**
 * [Runtime preferences](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#runtime-preferences)
 * [Extension points](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#gnu-arm-eclipse-extension-points)
 
