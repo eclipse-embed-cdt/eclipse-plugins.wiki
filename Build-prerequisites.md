@@ -120,7 +120,7 @@ Import projects using Maven
   * click **Next**
 * Maven Projects
   * Root Directory: .../GNU ARM Eclipse/gnuarmeclipse.git
-  * Add project(s) to working set: GNU ARM Eclipse SE
+  * Add project(s) to working set: GNU ARM Eclipse
   * click **Finish**
 If doing this on a fresh Eclipse, accept to install **Tycho Project Configurators**.
 Restart.
