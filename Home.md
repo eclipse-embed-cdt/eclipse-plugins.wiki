@@ -26,7 +26,7 @@ The GNU ARM Eclipse plug-ins define several custom extension points, to facilita
 
 ## Miscellaneous
 * [Eclipse Development Tips & Tricks](Eclipse-tips-tricks)
-* PAD file
+* [[PAD file]]
 
 ## How to build
 How to build the plug-ins from sources and publish them.
