@@ -201,3 +201,7 @@ Note: at this moment the system should send a notification to all clients watchi
 ## Update the Wiki page
 
 Go to the Wiki [Releases](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki/Releases) and update the page to include the link to the new Release.
+
+## Update the _latest release_ link
+
+In the [main Wiki](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki) page, go to the Releases section and update the **latest release** link to point to the newly added Wiki page and release.
