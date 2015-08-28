@@ -1,6 +1,6 @@
 # How to publish
 
-The plug-ins are published both as update sites (on SourceForge) and as archives (on GitHub as [Releases](https://github.com/gnuarmeclipse/gnuarmeclipse/releases)).
+The plug-ins are published both as update sites (on SourceForge, as an Eclipse update site, with multiple mirrors) and as archives (on GitHub as [Releases](https://github.com/gnuarmeclipse/gnuarmeclipse/releases)).
 
 The reason SourceForge is still used is that GitHub does not provide a convenient way to publish an Eclipse update site.
 
