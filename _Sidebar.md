@@ -14,4 +14,4 @@
 
 **[Releases](Releases)**
 
-**[[About]]**
+**[About](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#about)**
