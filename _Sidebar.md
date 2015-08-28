@@ -4,7 +4,8 @@
 * [Support]()
 
 **[How it works](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-it-works)**
-* TBD
+* [Runtime preferences](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#runtime-preferences)
+* [Extension points](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#gnu-arm-eclipse-extension-points)
 
 **[How to build](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-to-build)**
 * [How to build](Build-procedure)
