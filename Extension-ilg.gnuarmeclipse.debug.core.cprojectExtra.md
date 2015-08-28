@@ -22,7 +22,7 @@ The only function required is:
 
 The [ilg.gnuarmeclipse.debug.gdbjtag.data/CProjectExtraDataManagerProxy.java](https://github.com/gnuarmeclipse/gnuarmeclipse/blob/develop/ilg.gnuarmeclipse.debug.gdbjtag/src/ilg/gnuarmeclipse/debug/gdbjtag/data/CProjectExtraDataManagerProxy.java) class enumerates all **cprojectExtra** extension points and returns the first one that can provide data for the requested configuration.
 
-This CProjectExtraDataManagerProxy.getExtraProperties(config) is called from PeripheralsService.etPeripherals(IContainerDMContext containerDMContext, DataRequestMonitor<IPeripheralDMContext[]> drm):
+This `CProjectExtraDataManagerProxy.getExtraProperties(config)` is called from `PeripheralsService.etPeripherals(IContainerDMContext containerDMContext, DataRequestMonitor<IPeripheralDMContext[]> drm)`:
 
     String vendorId = null;
     String deviceName = null;
