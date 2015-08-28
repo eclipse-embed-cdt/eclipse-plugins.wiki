@@ -69,5 +69,5 @@ How to build the plug-ins from sources and publish them.
 
 ## About
 * About the project
-* About this site
-* About the authors
+* [About this site](About-site)
+* [About the authors](About-authors)
