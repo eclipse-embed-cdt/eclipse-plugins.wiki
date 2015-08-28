@@ -105,7 +105,7 @@ On Windows, without a git command, you can use Eclipse to clone the Git reposito
   * click **Next**
 * Local Destination
   * Directory: .../GNU ARM Eclipse/gnuarmeclipse.git
-  * Initial branch: stable
+  * Initial branch: stable (or devel, for the latest development version)
   * click **Next**
 * Select a wizard to use for importing projects
   * click **Cancel** (do NOT import any projects)
