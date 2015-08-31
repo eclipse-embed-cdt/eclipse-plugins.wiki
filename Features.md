@@ -34,7 +34,7 @@ Other features of the cross build plug-in are:
 
 ## Supported toolchains
 
-The build plug-in supports most existing toolchains currently available for both 32 and 64-bit ARM processors.
+The build plug-in supports most existing toolchains currently available for both 32 and 64-bits ARM processors.
 
 ### ARM toolchains
 
