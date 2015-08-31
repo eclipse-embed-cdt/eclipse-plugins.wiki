@@ -9,7 +9,7 @@ In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in gene
 
 ### [[Downloads]]
 
-### Install
+### [[Install]]
   * [Overview](Install)
   * [Eclipse plug-ins install](Plugins-install)
   * [Toolchain(s) install](Toolchain-install)
@@ -34,13 +34,13 @@ In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in gene
   * [The packs manager (CMSIS)](Packs-manager)
   * [Assign a device](Project-device)
 
-### Templates
+### [[Templates]]
   * [Overview](Templates)
   * [[Cortex-M template]]
   * [[STM32Fxx templates]]
   * [[Freescale KLxx templates]]
 
-### Debugging
+### [[Debugging]]
   * [Overview](Debugging)
   * [The SEGGER J-Link plug-in](J-Link-debugging)
   * [The OpenOCD plug-in](OpenOCD-debugging)
