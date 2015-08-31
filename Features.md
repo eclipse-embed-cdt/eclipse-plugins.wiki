@@ -20,17 +20,17 @@ Other features of the cross build plug-in are:
 
 ## Contents
 
-1. [Supported toolchains](#)
-1. [Extra build steps](#)
-1. [Discovery Options & Indexing](#)
-1. [Simplified multiple tools configurations](#)
-1. [Fully configurable toolchains](#)
-1. [Advanced toolchain path management](#)
-1. [Functional ready to run templates](#)
-1. [Debugging support](#)
-1. [The packages manager perspective](#)
-1. [Peripherals registers view in debug](#)
-1. [Device and board documentation files](#)
+1. [Supported toolchains](#supported-toolchains)
+1. [Extra build steps](#extra-build-steps)
+1. [Discovery Options & Indexing](#discovery-options--indexing)
+1. [Simplified multiple tools configurations](#simplified-multiple-tools-configurations)
+1. [Fully configurable toolchains](#fully-configurable-toolchains)
+1. [Advanced toolchain path management](#advanced-toolchain-path-management)
+1. [Functional ready to run templates](#functional-ready-to-run-templates)
+1. [Debugging support](#debugging-support)
+1. [The packages manager perspective](#the-packages-manager-perspective)
+1. [Peripherals registers view in debug](#peripherals-registers-view-in-debug)
+1. [Device and board documentation files](#device-and-board-documentation-files)
 
 ## Supported toolchains
 
