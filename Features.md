@@ -95,7 +95,7 @@ The traditional way of accessing the toolchain components was to add the toolcha
 
 The GNU ARM Eclipse cross build plug-in provides advanced toolchain path management; for more details, please read the separate [Toolchain path management][4] page
 
-Improved project portability
+## Improved project portability
 
 Even more, for improved project portability, the toolchain path is stored in the workspace, in preference to the path stored in the project.
 
