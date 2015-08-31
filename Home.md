@@ -7,52 +7,53 @@ In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in gene
 ## How to use
 ### [[Features]]
 
+### [[Downloads]]
+
 ### Install
-  * Overview
-  * Eclipse plug-ins install
-  * Toolchain(s) install
-  * Windows build tools (make & rm) install
+  * [Overview](Install)
+  * [Eclipse plug-ins install](Plugins-install)
+  * [Toolchain(s) install](Toolchain-install)
+  * [Windows build tools (make & rm) install](https://github.com/gnuarmeclipse/windows-build-tools/wiki/Install)
   * Debugging
-    * Overview
-    * SEGGER J-Link install
-    * OpenOCD install
-    * QEMU install
-  * Downloads
+    * [Overview](Debugging-install)
+    * [SEGGER J-Link install](JLink-install)
+    * [OpenOCD install](OpenOCD-install)
+    * [QEMU install](QEMU-install)
 
 ### Important
-  * Workspace preferences
-  * Toolchain path
-  * Project portability
+  * [[Workspace preferences]]
+  * [[Toolchain path]]
+  * [[Project portability]]
 
 ### Tutorials
-  * Create a Blinky ARM test project
-  * Create a Hello ARM test project
+  * [Create a Blinky ARM test project](Tutorial-Blinky)
+  * [Create a Hello ARM test project](Tutorial-Hello)
 
 ### How to use
-  * The managed build plug-in
-  * The packs manager (CMSIS)
-  * Assign a device
+  * [The managed build plug-in](Managed-build)
+  * [The packs manager (CMSIS)](Packs-manager)
+  * [Assign a device](Project-device)
 
 ### Templates
-  * Overview
-  * Cortex-M template
-  * STM32Fxx templates
-  * Freescale KLxx templates
+  * [Overview](Templates)
+  * [[Cortex-M template]]
+  * [[STM32Fxx templates]]
+  * [[Freescale KLxx templates]]
 
 ### Debugging
-  * Overview
-  * The SEGGER J-Link plug-in
-  * The OpenOCD plug-in
-  * The QEMU plug-in
-  * The peripheral registers view (CMSIS)
+  * [Overview](Debugging)
+  * [The SEGGER J-Link plug-in](J-Link-debugging)
+  * [The OpenOCD plug-in](OpenOCD-debugging)
+  * [The QEMU plug-in](QEMU-debugging)
+  * [The peripheral registers view (CMSIS)](Peripheral-registers)
 
 ### Advanced
-* Headless builds
+* [[Headless builds]]
 
 ### Support
-* Known issues
-* FAQ
-* SourceForge tickets
+* [[Known issues]]
+* [[FAQ]]
+* [[GitHub tickets]]
 
 ## Under the hood
 ### Runtime preferences
@@ -115,6 +116,6 @@ How to build the plug-ins from sources and publish them.
 * [older releases](Releases)
 
 ## About
-* About the project
+* [About the project](About-project)
 * [About this site](About-site)
 * [About the authors](About-authors)
