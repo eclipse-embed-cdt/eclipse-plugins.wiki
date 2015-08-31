@@ -115,7 +115,4 @@ How to build the plug-ins from sources and publish them.
 * [latest release](Release-v2.9.3-201508190739) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.3-201508190739)
 * [older releases](Releases)
 
-## About
-* [About the project](About-project)
-* [About this site](About-site)
-* [About the authors](About-authors)
+## [[About]]
