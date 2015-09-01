@@ -2,6 +2,7 @@
 
 **[How to use](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#how-to-use)**
 * [[Features]]
+* [[Downloads]]
 * [Install](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#install)
 * [Important](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#important)
 * [Tutorials](https://github.com/gnuarmeclipse/gnuarmeclipse/wiki#tutorials)
