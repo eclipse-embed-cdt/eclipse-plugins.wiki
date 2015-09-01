@@ -40,5 +40,5 @@ Sometimes tools releases include fixes affecting only a limited number of platfo
 
 The previous **Files** section in the **SourceForge** project is now deprecated and will be preserved only for archiving purposes; it will no longer be maintained and future releases will not be published there. 
 
-It is highly recommended to use only the GitHub Releases pages for all downloads.
+It is highly recommended to use only the **GitHub Releases** pages for all downloads.
 
