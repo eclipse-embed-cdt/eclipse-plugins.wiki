@@ -15,7 +15,7 @@ The Eclipse update site is currently hosted on SourceForge, to make use of the w
 
 ## GitHub _releases_ pages
 
-For all other manual downloads, the binary files are published as GitHub Releases, for each project.
+For all other manual downloads, the binary files are published as **GitHub Releases**, for each project.
 
 For example to access the QEMU binaries:
 - go to the **GNU ARM Eclipse QEMU** project at [gnuarmeclipse/qemu](https://github.com/gnuarmeclipse/qemu)
