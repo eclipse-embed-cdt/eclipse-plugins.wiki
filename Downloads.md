@@ -11,6 +11,8 @@ There are two methods:
 The Eclipse update site is currently hosted on SourceForge, to make use of the wide network of mirror sites SourceForge provides. The public URL is:
 - **http://gnuarmeclipse.sourceforge.net/updates**
 
+![GNU ARM Eclipse updates URL.](images/2015/install-new-software-updates-url.png)
+
 ## GitHub releases pages
 
 For all other manual downloads, the binary files are published as GitHub Releases, for each project.
