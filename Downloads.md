@@ -36,7 +36,7 @@ Sometimes tools releases include fixes affecting only a limited number of platfo
  
 ## Deprecated SourceForge files
 
-The previous **Files** section in the **SourceForge** project is now deprecated and will will be preserved only for archiving purposes, but it will no longer be maintained and future releases will not be published there. 
+The previous **Files** section in the **SourceForge** project is now deprecated and will be preserved only for archiving purposes, but it will no longer be maintained and future releases will not be published there. 
 
 It is highly recommended to use only the GitHub releases pages for all downloads.
 
