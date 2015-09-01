@@ -1,4 +1,4 @@
-# Downloading binary files
+# How to download the binary files
 
 During the various install or update steps, it will be necessary to access the binary files with the new releases.
 
