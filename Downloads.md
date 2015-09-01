@@ -3,8 +3,8 @@
 During the various install or update steps, it will be necessary to access the binary files with the new releases.
 
 There are two methods:
-- automatic downloads, via the Eclipse update mechanism, to install and update the Eclipse plug-ins 
-- manual downloads, to install various tools (like OpenOCD/QEMU/Windows Build Tools/etc)
+- **automatic** downloads, via the Eclipse update mechanism, to install and update the Eclipse plug-ins 
+- **manual** downloads, to install various tools (like OpenOCD/QEMU/Windows Build Tools/etc)
 
 ## Eclipse update site
 
