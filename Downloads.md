@@ -30,7 +30,7 @@ For example to access the QEMU binaries:
 
 ## Previous releases
 
-As per the GitHub paradigm, each new release is identified by a unique Git tag, linked to a given Git commit, so all previous releases are usually preserved, and remain available as an archive.
+As per the GitHub paradigm, each new release is identified by a unique Git tag, linked to a given Git commit, so **all previous releases are usually preserved**, and remain available mainly for archiving purposes.
 
 ## Partial releases
 
