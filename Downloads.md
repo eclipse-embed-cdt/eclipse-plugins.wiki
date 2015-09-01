@@ -13,7 +13,7 @@ The Eclipse update site is currently hosted on SourceForge, to make use of the w
 
 ![GNU ARM Eclipse updates URL.](images/2015/install-new-software-updates-url.png)
 
-## GitHub releases pages
+## GitHub _releases_ pages
 
 For all other manual downloads, the binary files are published as GitHub Releases, for each project.
 
