@@ -111,6 +111,10 @@ How to build the plug-ins from sources and publish them.
 
 -   [GNU ARM Eclipse: open source tools with (experimental) CMSIS Pack support](http://community.arm.com/groups/tools/blog/2014/07/17/gnu-arm-eclipse-open-source-tools-with-experimental-cmsis-pack-support)
 
+### References to GNU ARM Eclipse
+
+- [Getting Started With STM32 Nucleo Development](http://www.amazon.com/Getting-Started-STM32-Nucleo-Development-ebook/dp/B00WBU4BPW)
+
 ## Releases
 * [latest release](Release-v2.9.3-201508190739) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.3-201508190739)
 * [older releases](Releases)
