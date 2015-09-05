@@ -2,14 +2,14 @@
 
 These plug-ins provide Eclipse CDT (C/C++ Development Tooling) extensions for **GNU ARM toolchains like GNU Tools for ARM Embedded Processors**, **Linaro**, etc.
 
-In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in general to **manage ARM and AArch64 projects** (executables and static/shared libraries, in both 32 and 64-bits versions) with the Eclipse framework (currently tested up to Eclipse 4.4 Luna). The plug-ins run on **Windows**, **GNU/Linux** and **OS X**. For more details please visit the [[Features]] page.
+In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in general to **manage ARM and AArch64 projects** (executables and static/shared libraries, in both 32 and 64-bits versions) with the Eclipse framework (currently tested up to Eclipse 4.4 Luna). The plug-ins run on **Windows**, **GNU/Linux** and **OS X**. For more details please visit the [Features](Features) page.
 
 ## How to use
-### [[Features]]
+### [Features](Features)
 
-### [[Downloads]]
+### [Downloads](Downloads)
 
-### [[Install]]
+### [Install](Install)
   * [Overview](Install)
   * [Eclipse plug-ins install](Plugins-install)
   * [Toolchain(s) install](Toolchain-install)
@@ -21,9 +21,9 @@ In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in gene
     * [QEMU install](QEMU-install)
 
 ### Important
-  * [[Workspace preferences]]
-  * [[Toolchain path]]
-  * [[Project portability]]
+  * [Workspace preferences](Workspace-preferences)
+  * [Toolchain path](Toolchain-path)
+  * [Project portability](Project-portability)
 
 ### Tutorials
   * [Create a Blinky ARM test project](Tutorial-Blinky)
@@ -34,13 +34,13 @@ In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in gene
   * [The packs manager (CMSIS)](Packs-manager)
   * [Assign a device](Project-device)
 
-### [[Templates]]
+### [Templates](Templates)
   * [Overview](Templates)
-  * [[Cortex-M template]]
-  * [[STM32Fxx templates]]
-  * [[Freescale KLxx templates]]
+  * [Cortex-M template](Cortex-M-template)
+  * [STM32Fxx templates](STM32Fxx-templates)
+  * [Freescale KLxx templates](Freescale-KLxx-templates)
 
-### [[Debugging]]
+### [Debugging](Debugging)
   * [Overview](Debugging)
   * [The SEGGER J-Link plug-in](J-Link-debugging)
   * [The OpenOCD plug-in](OpenOCD-debugging)
@@ -48,12 +48,12 @@ In short, the GNU ARM Eclipse plug-ins allow to create, build, debug and in gene
   * [The peripheral registers view (CMSIS)](Peripheral-registers)
 
 ### Advanced
-* [[Headless builds]]
+* [Headless builds](Headless-builds)
 
 ### Support
-* [[Known issues]]
-* [[FAQ]]
-* [[GitHub tickets]]
+* [Known issues](Known-issues)
+* [FAQ](FAQ)
+* [GitHub tickets](GitHub-tickets)
 
 ## Under the hood
 ### Runtime preferences
@@ -74,7 +74,7 @@ The GNU ARM Eclipse plug-ins define several custom extension points, to facilita
 
 ## Miscellaneous
 * [Eclipse Development Tips & Tricks](Eclipse-tips-tricks)
-* [[PAD file]]
+* [PAD file](PAD-file)
 
 ## How to build
 How to build the plug-ins from sources and publish them.
@@ -82,7 +82,7 @@ How to build the plug-ins from sources and publish them.
 * [How to build](Build-procedure)
 * [How to publish](Publish-procedure)
 * [Development environment](Development-environment)
-* [[Change log]] ([2014](Change-log-2014)) ([2013](Change-log-2013)) ([v0.5.x](Change-log-v05x))
+* [Change log](Change-log) ([2014](Change-log-2014)) ([2013](Change-log-2013)) ([v0.5.x](Change-log-v05x))
 
 ## Hardware
 * [J-Link and STM32 boards](J-Link-STM32-boards) (how to build a cable to connect the J-Link to STM32 DISCOVERY and NUCLEO boards)
@@ -119,4 +119,5 @@ How to build the plug-ins from sources and publish them.
 * [latest release](Release-v2.9.3-201508190739) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.3-201508190739)
 * [older releases](Releases)
 
-## [[About]]
+## [About](About)
+
