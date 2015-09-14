@@ -116,7 +116,7 @@ How to build the plug-ins from sources and publish them.
 - [Getting Started With STM32 Nucleo Development](http://www.amazon.com/Getting-Started-STM32-Nucleo-Development-ebook/dp/B00WBU4BPW)
 
 ## Releases
-* [latest release](Release-v2.9.3-201508190739) [(download)](https://github.com/gnuarmeclipse/gnuarmeclipse/releases/tag/v2.9.3-201508190739)
+* [latest release](Release-v2.9.3-201508190739) [(download)](https://github.com/gnuarmeclipse/plug-ins/releases/tag/v2.9.3-201508190739)
 * [older releases](Releases)
 
 ## [About](About)
